@@ -43,6 +43,7 @@ More solutions will be added as I continue learning and practicing.
 - [1910. Remove All Occurrences of a Substring](./1910-remove-all-occurrences-of-a-substring.cpp) - C++
 - [2000. Reverse Prefix of Word](./2000-reverse-prefix-of-word) - C++
 - [2264. Largest 3-Same-Digit Number in String](./2264-largest-3-same-digit-number-in-string.cpp) - C++
+- [2574. Left and Right Sum Differences](./2574-left-and-right-sum-differences.cpp) - C++
 - [2706. Buy Two Chocolates](./2706-buy-two-chocolates.cpp) - C++
 - [2785. Sort Vowels in a String](./2785-sort-vowels-in-a-string.cpp) - C++
 - [2864. Maximum Odd Binary Number](./2864-maximum-odd-binary-number.cpp) - C++
