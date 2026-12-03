@@ -41,6 +41,7 @@ More solutions will be added as I continue learning and practicing.
 - [1480. Running Sum of 1d Array](./1480-running-sum-of-1d-array.cpp) - C++
 - [1582. Special Positions in a Binary Matrix](./1582-special-positions-in-a-binary-matrix.cpp) - C++
 - [1624. Largest Substring Between Two Equal Characters](./1624-largest-substring-between-two-equal-characters.cpp) - C++
+- [1672. Richest Customer Wealth](./1672-richest-customer-wealth.cpp) - C++
 - [1732. Find the Highest Altitude](./1732-find-the-highest-altitude.cpp) - C++
 - [1832. Check if the Sentence Is Pangram](./1832-check-if-sentence-is-pangram.cpp) - C++
 - [1910. Remove All Occurrences of a Substring](./1910-remove-all-occurrences-of-a-substring.cpp) - C++
