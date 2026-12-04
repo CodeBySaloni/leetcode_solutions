@@ -22,6 +22,7 @@ More solutions will be added as I continue learning and practicing.
 - [12. Integer to Roman](./0012-integer-to-roman.cpp) - C++
 - [13. Roman to Integer](./0013-roman-to-integer.cpp) - C++
 - [26. Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array.cpp) - C++
+- [34. Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array.cpp) - C++
 - [75. Sort Colors](./0075-sort-colors.cpp) - C++
 - [125. Valid Palindrome](./0125-valid-palindrome.cpp) - C++
 - [136. Single Number](./0136-single-number.cpp) - C++
