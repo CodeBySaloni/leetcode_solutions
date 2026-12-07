@@ -48,6 +48,7 @@ More solutions will be added as I continue learning and practicing.
 - [1732. Find the Highest Altitude](./1732-find-the-highest-altitude.cpp) - C++
 - [1832. Check if the Sentence Is Pangram](./1832-check-if-sentence-is-pangram.cpp) - C++
 - [1910. Remove All Occurrences of a Substring](./1910-remove-all-occurrences-of-a-substring.cpp) - C++
+- [1920. Build Array from Permutation](./1920-build-array-from-permutation.cpp) - C++
 - [2000. Reverse Prefix of Word](./2000-reverse-prefix-of-word) - C++
 - [2264. Largest 3-Same-Digit Number in String](./2264-largest-3-same-digit-number-in-string.cpp) - C++
 - [2574. Left and Right Sum Differences](./2574-left-and-right-sum-differences.cpp) - C++
