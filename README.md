@@ -37,6 +37,7 @@ More solutions will be added as I continue learning and practicing.
 - [389. Find the Difference](./0389-find-the-difference.cpp) - C++
 - [409. Longest Palindrome](./0409-longest-palindrome.cpp) - C++
 - [443. String Compression](./0433-string-compression.cpp) - C++
+- [448. Find All Numbers Disappeared in an Array](./0448-find-all-numbers-disappeared-in-an-array.cpp) - C++
 - [455. Assign Cookies](./0455-assign-cookies.cpp) - C++
 - [704. Binary Search](./0704-binary-search.cpp) - C++
 - [724. Find Pivot Index](./0724-find-pivot-index.cpp) - C++
