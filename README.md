@@ -30,6 +30,7 @@ More solutions will be added as I continue learning and practicing.
 - [151. Reverse Words in a String](./0151-reverse-words-in-a-string.cpp) - C++
 - [153. Find Minimum in Sorted Rotated Array](./0153-find-minimum-in-rotated-sorted-array.cpp) - C++
 - [167. Two Sum II - Input Array Is Sorted](./0167-two-sum-II.cpp) - C++
+- [169. Majority Element](./0169-majority-element.cpp) - C++
 - [217. Contains Duplicate](./0217-contains-duplicate.cpp) - C++
 - [240. Search a 2D Matrix II](./0240-search-a-2D-matrix-II.cpp) - C++
 - [344. Reverse String](./0344-reverse-string.cpp) - C++
