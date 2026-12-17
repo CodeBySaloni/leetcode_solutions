@@ -25,7 +25,7 @@ More solutions will be added as I continue learning and practicing.
 - [33. Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array.cpp) - C++
 - [34. Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array.cpp) - C++
 - [48. Rotate Image](./0048-rotate-image.cpp) - C++
-- [54. Spiral Matrix] (./0054-spiral-matrix.cpp) - C++
+- [54. Spiral Matrix](./0054-spiral-matrix.cpp) - C++
 - [75. Sort Colors](./0075-sort-colors.cpp) - C++
 - [125. Valid Palindrome](./0125-valid-palindrome.cpp) - C++
 - [136. Single Number](./0136-single-number.cpp) - C++
