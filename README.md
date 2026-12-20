@@ -42,6 +42,7 @@ More solutions will be added as I continue learning and practicing.
 - [443. String Compression](./0433-string-compression.cpp) - C++
 - [448. Find All Numbers Disappeared in an Array](./0448-find-all-numbers-disappeared-in-an-array.cpp) - C++
 - [455. Assign Cookies](./0455-assign-cookies.cpp) - C++
+- [485. Max Consecutive Ones](./0485-max-consecutive-ones.cpp) - C++
 - [704. Binary Search](./0704-binary-search.cpp) - C++
 - [724. Find Pivot Index](./0724-find-pivot-index.cpp) - C++
 - [977. Squares of a Sorted Array](./0977-squares-of-a-sorted-array.cpp) - C++
