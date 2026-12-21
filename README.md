@@ -59,6 +59,7 @@ More solutions will be added as I continue learning and practicing.
 - [1920. Build Array from Permutation](./1920-build-array-from-permutation.cpp) - C++
 - [2000. Reverse Prefix of Word](./2000-reverse-prefix-of-word) - C++
 - [2264. Largest 3-Same-Digit Number in String](./2264-largest-3-same-digit-number-in-string.cpp) - C++
+- [2433. Find The Original Array of Prefix Xor](./2433-find-the-original-array-of-prefix-xor.cpp)- C++
 - [2574. Left and Right Sum Differences](./2574-left-and-right-sum-differences.cpp) - C++
 - [2706. Buy Two Chocolates](./2706-buy-two-chocolates.cpp) - C++
 - [2785. Sort Vowels in a String](./2785-sort-vowels-in-a-string.cpp) - C++
