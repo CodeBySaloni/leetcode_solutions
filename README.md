@@ -47,6 +47,7 @@ More solutions will be added as I continue learning and practicing.
 - [724. Find Pivot Index](./0724-find-pivot-index.cpp) - C++
 - [977. Squares of a Sorted Array](./0977-squares-of-a-sorted-array.cpp) - C++
 - [1108. Defanging an IP Address](./1108-defanging-an-IP-address.cpp) - C++
+- [1295. Find Numbers with Even Number of Digits](./1295-find-numbers-with-even-number-of-digits.cpp) - C++
 - [1464. Maximum Product of Two Elements in an Array](./1464-maximum-product-of-two-elements-in-an-array.cpp) - C++
 - [1480. Running Sum of 1d Array](./1480-running-sum-of-1d-array.cpp) - C++
 - [1486. XOR Operations in an Array](./1486-XOR-operation-in-array.cpp) - C++
