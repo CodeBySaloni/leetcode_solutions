@@ -59,6 +59,7 @@ More solutions will be added as I continue learning and practicing.
 - [1832. Check if the Sentence Is Pangram](./1832-check-if-sentence-is-pangram.cpp) - C++
 - [1910. Remove All Occurrences of a Substring](./1910-remove-all-occurrences-of-a-substring.cpp) - C++
 - [1920. Build Array from Permutation](./1920-build-array-from-permutation.cpp) - C++
+- [1929. Concatenation of Array](./1929-concatenation-of-array.cpp) - C++
 - [2000. Reverse Prefix of Word](./2000-reverse-prefix-of-word) - C++
 - [2114. Maximum Number of Words Found in Sentences](./2114-maximum-number-of-words-found-in-sentences.cpp) - C++
 - [2264. Largest 3-Same-Digit Number in String](./2264-largest-3-same-digit-number-in-string.cpp) - C++
