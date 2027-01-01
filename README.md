@@ -22,7 +22,7 @@ More solutions will be added as I continue learning and practicing.
 - [12. Integer to Roman](./0012-integer-to-roman.cpp) - C++
 - [13. Roman to Integer](./0013-roman-to-integer.cpp) - C++
 - [26. Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array.cpp) - C++
-- [28. Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string) - C++
+- [28. Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string.cpp) - C++
 - [33. Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array.cpp) - C++
 - [34. Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array.cpp) - C++
 - [48. Rotate Image](./0048-rotate-image.cpp) - C++
